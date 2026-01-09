@@ -1,0 +1,18 @@
+# Java build
+target/
+*.class
+
+# Node modules (Frontend - Rất nặng, không được up lên)
+node_modules/
+dist/
+build/
+.env
+
+# IDE settings (Cấu hình riêng của máy bạn)
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Log
+*.log
